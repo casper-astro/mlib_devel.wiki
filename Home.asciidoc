@@ -109,14 +109,11 @@ Feel free to add or remove arguments as you wish or need. The design should run 
 
 **JASPER MLIB_DEVEL DIRECTORY STRUCTURE** 
 
--jasper_library/hdl_sources
-  HDL source files for all user IP
+-**jasper_library/hdl_sources**: HDL source files for all user IP
 
--jasper_library/yellow_blocks
- python classes for each yellow block in the simulink xps blockset. These classes contain the python code which tells the tool flow how each yellow block should modify the project's top-level HDL source file and vivado project.
+-**jasper_library/yellow_blocks**: python classes for each yellow block in the simulink xps blockset. These classes contain the python code which tells the tool flow how each yellow block should modify the project's top-level HDL source file and vivado project.
 
--jasper_library/platforms
- a yaml file specifying information about a specific hardware platform. Mostly this is used to  map pythonic constraints - i.e., "connect signal my_led to the board's led[4] pin" - to hardware  constraints - i.e. " my_led -> LOC XXX, my_led -> IOSTD XXX". This file also includes source files the platform requires to compile. The source files in jasper_library/hdl_sources/<platform_name>/ are automatically included. jasper_library/hdl_sources/<platform_name>/top.v is used as a starting point for HDL generation.
+-**jasper_library/platforms**: a yaml file specifying information about a specific hardware platform. Mostly this is used to  map pythonic constraints - i.e., "connect signal my_led to the board's led[4] pin" - to hardware  constraints - i.e. " my_led -> LOC XXX, my_led -> IOSTD XXX". This file also includes source files the platform requires to compile. The source files in jasper_library/hdl_sources/<platform_name>/ are automatically included. jasper_library/hdl_sources/<platform_name>/top.v is used as a starting point for HDL generation.
 
 There's a few matlab scripts in jasper_library which turn a simulink diagram into source/configuration files that the rest of the tool flow can understand.
 
