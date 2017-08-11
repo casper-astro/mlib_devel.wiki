@@ -95,9 +95,9 @@ This will run the front end peripheral file generation and IP compile process us
 This will run the front end peripheral file generation and IP compile process using the Vivado system generator. 
 “python .../exec_flow.py -m /home/aisaacson/work/git_work/mlib_devel/jasper_library/test_models/test_snap.slx --perfile --frontend”
 
-23) Python method: Open a new terminal <CTRL+ALT+T>, and source the following files from the “mlib_devel” directory:
+23) **Python method:** Open a new terminal <CTRL+ALT+T>, and source the following files from the “mlib_devel” directory:
 “source startsg”
-This is an important step, because the Xilinx and Matlab paths will not be specified properly and “exec_flow.py” will fail to run.
+This is an important step, because the Xilinx and Matlab paths will not be specified properly and    “exec_flow.py” will fail to run.
 
 24) **Python method:** Using the terminal, run the complete “exec_flow” command:
 “python .../exec_flow.py -m /home/aisaacson/work/git_work/mlib_devel/jasper_library/test_models/test_snap.slx --perfile --frontend --middleware --backend --software” if you are using Vivado or 
