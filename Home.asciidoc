@@ -106,3 +106,23 @@ This is an important step, because the Xilinx and Matlab paths will not be speci
 Feel free to add or remove arguments as you wish or need. The design should run through the whole tool flow generation process and when complete the ISE or Vivado compile will of completed without any errors and with a little luck there will be no timing issues. The Vivado compile will determine if timing is met or not and display this to the screen. The ISE compile will display the slack time and report for setup and hold times to the screen. The user will need to monitor the slack time variable to see whether the compile has met timing or not. If the slack time is negative then timing is not met and if the slack time is positive for both setup and hold timing then the design has met the timing requirements.
 
 25) **Python method:** The output directories are generated where the *.slx file sits. In my case, because I was using “test_snap.slx”, the directories were generated under “jasper_library/test_models/test_snap”. The following directories were created under “test_snap” and should be the same as yours: “sysgen” (contains the system generator files), “outputs” (contains the bof and fpg files) and “myproj” (contains the Vivado or ISE projects files, source files, synth results and implementation results. The bin and bit files are also stored here). There is a slight difference to the output directories and files generated for the Vivado project mode and non-project mode. The Vivado project mode creates synthesis and implementation run folders with a project file under “myproj”.
+
+**JASPER MLIB_DEVEL DIRECTORY STRUCTURE** 
+
+-jasper_library/hdl_sources
+  HDL source files for all user IP
+
+-jasper_library/yellow_blocks
+ python classes for each yellow block in the simulink xps blockset. These classes contain the python code which tells the tool flow how each yellow block should modify the project's top-level HDL source file and vivado project.
+
+-jasper_library/platforms
+ a yaml file specifying information about a specific hardware platform. Mostly this is used to  map pythonic constraints - i.e., "connect signal my_led to the board's led[4] pin" - to hardware  constraints - i.e. " my_led -> LOC XXX, my_led -> IOSTD XXX". This file also includes source files the platform requires to compile. The source files in jasper_library/hdl_sources/<platform_name>/ are automatically included. jasper_library/hdl_sources/<platform_name>/top.v is used as a starting point for HDL generation.
+
+There's a few matlab scripts in jasper_library which turn a simulink diagram into source/configuration files that the rest of the tool flow can understand.
+
+Then there's the entire mlib_devel/casper_library, which is all the matlab/simulink files for the casper DSP (Digital Signal Processing) libraries.
+
+Everything in mlib_devel/xps_base is obsolete. It contains the pcores, which the old casper tool set utilises. Jasper does not make use of this though.
+
+Then there is the entire mlib_devel/xps_library, which contains all the matlab/simulink yellow block files for the casper XPS (Xilinx Platform Studio) libraries.
+
