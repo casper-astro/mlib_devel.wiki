@@ -24,7 +24,7 @@ This will install the python package.
 “sudo pip install pyyaml”. This will install the yaml python module.
 
 8) Using the terminal, type the following:
-“git clone https://github.com/ska-sa/mlib_devel.git (master branch)”. 
+“git clone https://github.com/castro-astro/mlib_devel.git (master branch)”. 
 This will clone the mlib_devel repository onto your local machine.
 
 9) Using the terminal, type the following:
@@ -37,40 +37,40 @@ This should indicate that the master branch has been selected.
 
 12) Matlab/Python method: Using the terminal, type the following under “mlib_devel”:
 “./startsg” 
-It is currently not possible to compile for Altera or Lattice FPGAs. This script will source all the relevant Matlab and Xilinx paths, run matlab and start the system generator. Wait until the Matlab GUI has opened and Matlab is ready.
+It is currently not possible to compile for Altera or Lattice FPGAs. This script will source all the relevant   Matlab and Xilinx paths, run matlab and start the system generator. Wait until the Matlab GUI has opened and Matlab is ready.
 
-Matlab/Python method: In the Matlab command window, type the following:
+13) Matlab/Python method: In the Matlab command window, type the following:
 “simulink”. 
 This will start simulink. Wait until the Simulink window has opened.
 
-13) Matlab/Python method: In the Simulink Library Browser, click on the “open model or library” icon in the tab and select where your desired simulink file is (*.slx). There are some test files under “jasper_library/test_models”. I use “test_snap.slx” for this How To. Once the file has been selected, click “Open”. The “test_snap” design should open in the Simulink window.
+14) Matlab/Python method: In the Simulink Library Browser, click on the “open model or library” icon in the tab and select where your desired simulink file is (*.slx). There are some test files under “jasper_library/test_models”. I use “test_snap.slx” for this How To. Once the file has been selected, click “Open”. The “test_snap” design should open in the Simulink window.
 
-14) Matlab/Python method: Click the simulink design window (“test_snap”) and press the following:
+15) Matlab/Python method: Click the simulink design window (“test_snap”) and press the following:
 “Ctrl + D”. 
 This will update the simulink model and check for warnings or errors. Make sure there are no errors or warnings. A window should pop up if this is the case.
 
-15) Matlab/Python method: In the Matlab command window terminal, type the following:
+16) Matlab/Python method: In the Matlab command window terminal, type the following:
 “jasper_frontend”. 
 This will generate the yellow block peripheral file and run the system generator. Wait until the “XSG generation complete. Complete. Run ‘exec_flow.py -m ….” message is displayed. 
 
-16) Matlab/Python method: In the Matlab Command Window, cut the following text from it:
+17) Matlab/Python method: In the Matlab Command Window, cut the following text from it:
 “python ../exec_flow.py -m … --middleware --backend --software ... ”. The matlab generation process is now complete and now it is time to switch to Python.
  
-17) Matlab/Python method: Open a new terminal <CTRL+ALT+T>, and source the following files from the “mlib_devel” directory:
+18) Matlab/Python method: Open a new terminal <CTRL+ALT+T>, and source the following files from the “mlib_devel” directory:
 “startsg”
 This is an important step, because the Xilinx and Matlab paths will not be specified properly and “exec_flow.py” will fail to run if this is not done.
 
-18) Matlab/Python method: Using the terminal, paste the “python exec_flow.py….” command that was cut earlier from Matlab, in the terminal: 
+19) Matlab/Python method: Using the terminal, paste the “python exec_flow.py….” command that was cut earlier from Matlab, in the terminal: 
 “python exec_flow.py -m … --middleware --backend --software”.
 The script will be slightly different for ISE compiles. Press enter. This command will execute the middleware, which calls the yellow block constructors, creates the top.v file and generates the yaml file, which contains all the parameters needed for the backend to compile. The backend reads the yaml file and builds a list of sources, constraints, generates the constraints file and the tcl file. This tcl file is used by Vivado or ISE to compile the top.v file and all other relevant source files. This generates a bit and binary file, which is used to configure the FPGA. The software reads the binary file and generates a bof and fpg file. The arguments passed to exec_flow.py will be explained in more detail below when dealing with the Python method.
 
-19) Matlab/Python method: Using the terminal, wait until the design has finished compiling. Vivado compiles should indicate that there are no timing violations. ISE compiles will display the timing report. Check the slack times for the setup and hold reports. They should not be negative. If they are then your design is not meeting timing and some changes will need to be made to your design.
+20) Matlab/Python method: Using the terminal, wait until the design has finished compiling. Vivado compiles should indicate that there are no timing violations. ISE compiles will display the timing report. Check the slack times for the setup and hold reports. They should not be negative. If they are then your design is not meeting timing and some changes will need to be made to your design.
 
-20) Matlab/Python method: The output directories are generated where the *.slx file sits. In my case, because I was using “test_snap.slx”, the directories were generated under “jasper_library/test_models/test_snap”. The following directories were created under “test_snap” and should be the same as yours: “sysgen” (contains the system generator files), “outputs” (contains the bof and fpg files) and “myproj” (contains the Vivado or ISE projects files, source files, synth results and implementation results. The bin and bit files are also stored here). 
+21) Matlab/Python method: The output directories are generated where the *.slx file sits. In my case, because I was using “test_snap.slx”, the directories were generated under “jasper_library/test_models/test_snap”. The following directories were created under “test_snap” and should be the same as yours: “sysgen” (contains the system generator files), “outputs” (contains the bof and fpg files) and “myproj” (contains the Vivado or ISE projects files, source files, synth results and implementation results. The bin and bit files are also stored here). 
 
 NB: Instead of running “jasper_frontend” from the Matlab command window, you can run “jasper”, which will do all the above steps from 16) to now, but all display output will be routed through the Matlab Command window.   
 
-21) Python method: Before I explain this method it is important to explain how the “exec_flow” command works and the arguments that are passed to it. The “exec_flow”, which stands for “execution flow” can either run the whole flow or just parts of the flow depending on the needs of the user. The Vivado compile is done using project mode only. I have already explained the “--middleware”, “--backend” and “--software” arguments in step 19) above. There is also a “--perfile” and “--frontend” argument, which is not needed in the Matlab/Python method, but is required for the Python method. The “--perfile” and “--frontend” arguments run the yellow block peripheral file generation and the system generator compile, respectively. It is identical to running “jasper_frontend” from the command window in Matlab - see Matlab/Python method above. Below is a list of the “exec_flow” arguments.
+22) Python method: Before I explain this method it is important to explain how the “exec_flow” command works and the arguments that are passed to it. The “exec_flow”, which stands for “execution flow” can either run the whole flow or just parts of the flow depending on the needs of the user. The Vivado compile is done using project mode only. I have already explained the “--middleware”, “--backend” and “--software” arguments in step 19) above. There is also a “--perfile” and “--frontend” argument, which is not needed in the Matlab/Python method, but is required for the Python method. The “--perfile” and “--frontend” arguments run the yellow block peripheral file generation and the system generator compile, respectively. It is identical to running “jasper_frontend” from the command window in Matlab - see Matlab/Python method above. Below is a list of the “exec_flow” arguments.
  “--perfile”. Runs the front end peripheral file generation. If not specified, then it won’t generate the peripheral file.
 "--frontend”. This compiles the front end IP, which basically runs the system generator. If not specified, then the compile will not be run.
 “--middleware”. This runs the tool flow middle process. If not specified, then this process will not be run.
@@ -95,14 +95,14 @@ This will run the front end peripheral file generation and IP compile process us
 This will run the front end peripheral file generation and IP compile process using the Vivado system generator. 
 “python .../exec_flow.py -m /home/aisaacson/work/git_work/mlib_devel/jasper_library/test_models/test_snap.slx --perfile --frontend”
 
-22) Python method: Open a new terminal <CTRL+ALT+T>, and source the following files from the “mlib_devel” directory:
+23) Python method: Open a new terminal <CTRL+ALT+T>, and source the following files from the “mlib_devel” directory:
 “source startsg”
 This is an important step, because the Xilinx and Matlab paths will not be specified properly and “exec_flow.py” will fail to run.
 
-23) Python method: Using the terminal, run the complete “exec_flow” command:
+24) Python method: Using the terminal, run the complete “exec_flow” command:
 “python .../exec_flow.py -m /home/aisaacson/work/git_work/mlib_devel/jasper_library/test_models/test_snap.slx --perfile --frontend --middleware --backend --software” if you are using Vivado or 
 “python .../exec_flow.py -m /home/aisaacson/work/git_work/mlib_devel/jasper_library/test_models/test_snap.slx --perfile --frontend --middleware --backend --software --be ise” if you are using ISE
   
 Feel free to add or remove arguments as you wish or need. The design should run through the whole tool flow generation process and when complete the ISE or Vivado compile will of completed without any errors and with a little luck there will be no timing issues. The Vivado compile will determine if timing is met or not and display this to the screen. The ISE compile will display the slack time and report for setup and hold times to the screen. The user will need to monitor the slack time variable to see whether the compile has met timing or not. If the slack time is negative then timing is not met and if the slack time is positive for both setup and hold timing then the design has met the timing requirements.
 
-24) Python method: The output directories are generated where the *.slx file sits. In my case, because I was using “test_snap.slx”, the directories were generated under “jasper_library/test_models/test_snap”. The following directories were created under “test_snap” and should be the same as yours: “sysgen” (contains the system generator files), “outputs” (contains the bof and fpg files) and “myproj” (contains the Vivado or ISE projects files, source files, synth results and implementation results. The bin and bit files are also stored here). There is a slight difference to the output directories and files generated for the Vivado project mode and non-project mode. The Vivado project mode creates synthesis and implementation run folders with a project file under “myproj”.
+25) Python method: The output directories are generated where the *.slx file sits. In my case, because I was using “test_snap.slx”, the directories were generated under “jasper_library/test_models/test_snap”. The following directories were created under “test_snap” and should be the same as yours: “sysgen” (contains the system generator files), “outputs” (contains the bof and fpg files) and “myproj” (contains the Vivado or ISE projects files, source files, synth results and implementation results. The bin and bit files are also stored here). There is a slight difference to the output directories and files generated for the Vivado project mode and non-project mode. The Vivado project mode creates synthesis and implementation run folders with a project file under “myproj”.
