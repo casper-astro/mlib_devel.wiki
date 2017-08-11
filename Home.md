@@ -24,7 +24,7 @@ This will install the python package.
 “sudo pip install pyyaml”. This will install the yaml python module.
 
 8) Using the terminal, type the following:
-“git clone https://github.com/castro-astro/mlib_devel.git (master branch)”. 
+“git clone https://github.com/casper-astro/mlib_devel.git (master branch)”. 
 This will clone the mlib_devel repository onto your local machine.
 
 9) Using the terminal, type the following:
