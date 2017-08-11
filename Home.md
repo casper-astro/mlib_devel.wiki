@@ -1,6 +1,6 @@
 Welcome to the mlib_devel wiki!
 
-How To Run the Jasper tool flow 
+**HOW TO RUN JASPER** 
 
 1) OS Required/suggested: Ubuntu 14.04 LTS, Ubuntu 16.04 LTS (with tweaks to the system) and Red Hat Enterprise 6.6 (Santiago).
 
