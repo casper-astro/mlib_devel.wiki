@@ -7,7 +7,7 @@ Welcome to the mlib_devel wiki!
 2) This how to assumes that Matlab has already been installed - refer to the Matlab install how to document:  https://github.com/ska-sa/skarab_docs (master branch)
 
 3) If you are using Vivado as your compile backend then this how to assumes that Vivado has already been installed - refer to the Vivado install how to document: 
-*https://github.com/ska-sa/skarab_docs (master branch)
+  https://github.com/ska-sa/skarab_docs (master branch)
 
 4) If you are using ISE as your compile backend then this how to assumes that Xilinx ISE 14.7 has already been installed - refer to the ISE install how to document: 
 https://github.com/ska-sa/skarab_docs (master branch)
