@@ -1,3 +1,11 @@
+**Introduction**
+
+Mlib_devel is a set of libraries and tools that allow you to design for supported Xilinx FPGA hardware platforms. It uses Matlab Simulink, ISE/Vivado and Xilinx System Generator as a frontend to aid in design of particularly DSP systems.
+
+The tools create an ISE/Vivado project which is compiled using a generated TCL script. The output bitstream contains more than just the bitstream and includes major design configuration and a memory map of the devices in the design accessible from software. 
+
+The software to program and manage the hardware is available and called [CasperFGPA](https://github.com/casper-astro/casperfpga)
+
 **JASPER MLIB_DEVEL DIRECTORY STRUCTURE** 
 
 -**jasper_library/hdl_sources**: HDL source files for all user IP
