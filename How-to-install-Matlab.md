@@ -1,6 +1,6 @@
 This section explains How To install Matlab R2012b, R2015b and R2016b.
 
-**How to Install R2012b**
+## How to Install R2012b
 
 1) OS Required/suggested: Ubuntu 14.04 LTS
 2) Ubuntu 14.04. Using Nautilius, click on R2012b_UNIX.iso and extract
@@ -75,7 +75,7 @@ the required Matlab m files (*.m) and continue.
 CASPER wiki page:
 https://casper.berkeley.edu/wiki/MSSGE_Setup_with_Xilinx_14.x_and_Matlab_2012b
 
-**How To Install R2015b**
+## How To Install R2015b
 
 1) OS Required/suggested: Ubuntu 14.04 LTS
 2) Ubuntu 14.04. Using Nautilius, click on “R2015b_glnxa64.iso” and
@@ -157,7 +157,7 @@ the required Matlab m files (*.m) and continue.
 CASPER wiki page:
 https://casper.berkeley.edu/wiki/MSSGE_Setup_with_Xilinx_14.x_and_Matlab_2012b​ . NB: This may need to be updated when using R2015b (TBD).
 
-**How To Install R2016b**
+## How To Install R2016b
 
 1) OS Required/suggested: Ubuntu 14.04 LTS, Ubuntu 16.04 LTS (with tweaks), Red Hat 6.6 (Santiago).
 2) Ubuntu 14.04. Using Nautilius, click on “R2016b_glnxa64_dvd1.iso”
