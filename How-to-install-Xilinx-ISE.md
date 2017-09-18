@@ -71,12 +71,12 @@ Configuration Manager” by clicking “Close”.
 20) To install the USB driver please open up a terminal <ctrl+alt+T>
 and follow the instructions below:
 
-## Install the prerequisite 
+### ## Install the prerequisite 
 
 * On 32-bit: "sudo apt-get install gitk git-gui libusb-dev build-essential libc6-dev fxload"
 * On 64 bit: "sudo apt-get install gitk git-gui libusb-dev build-essential libc6-dev-i386 fxload"
 
-## Download the driver source and install
+### ## Download the driver source and install
 
 * "cd /opt/Xilinx"
 * "sudo git clone git://git.zerfleddert.de/usb-driver"
@@ -84,7 +84,7 @@ and follow the instructions below:
 * On 32 bit: "sudo make"
 * On 64 bit: "sudo make lib32"
 
-## Setup the driver
+### ## Setup the driver
 
 * "./setup_pcusb /opt/Xilinx/14.7/ISE_DS/ISE/" 
 
