@@ -5,3 +5,5 @@
 *[https://github.com/casper-astro/mlib_devel/wiki/Setting-up-the-tools Setup]
 
 *[https://github.com/casper-astro/mlib_devel/wiki/What-software-do-I-need Software Requirements]
+
+*[https://github.com/casper-astro/mlib_devel/wiki/How-to-install-Matlab Setup]
