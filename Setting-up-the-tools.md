@@ -1,17 +1,23 @@
-Welcome to the mlib_devel wiki!
+# Setting up the toolflow
 
-## HOW TO RUN JASPER
+This page explains how to install the CASPER tools and what supporting software is required to run them.
 
-1) **OS Required/suggested:** Ubuntu 14.04 LTS, Ubuntu 16.04 LTS (with tweaks to the system) and Red Hat Enterprise 6.6 (Santiago).
+## Getting the right tools for your hardware
+The CASPER tools have changed significantly to support Xilinx series 7 (and later) FPGAs. For these boards -- i.e. any FPGA platform based on a 7-series, UltraScale, or Ultrascale+ board -- you should follow the latest instructions in this guide for the _Vivado-based_ flow.
+For earlier platforms, which include ROACH1 and ROACH2, you should follow instructions for the _ISE-based_ flow.
 
-2) This how to assumes that Matlab has already been installed - refer to the Matlab install how to document:  https://github.com/ska-sa/skarab_docs (master branch)
+## Required 3rd Party Tools
 
-3) If you are using Vivado as your compile backend then this how to assumes that Vivado has already been installed - refer to the Vivado install how to document: 
-https://github.com/ska-sa/skarab_docs (master branch)
+**Operating System**
+We suggest Ubuntu 14.04 LTS, Ubuntu 16.04 LTS (with tweaks to the system) or Red Hat Enterprise 6.6 (Santiago). Other operating systems are viable, but proceed at your own risk!
 
-4) If you are using ISE as your compile backend then this how to assumes that Xilinx ISE 14.7 has already been installed - refer to the ISE install how to document: 
-https://github.com/ska-sa/skarab_docs (master branch)
-NB: SKARAB only needs Vivado, but you may wish to support ROACH platforms
+**MATLAB**
+The tools currently support MATLAB 2016b, and the corresponding version of Simulink. You will need to obtain this software, and corresponding licenses either direct from MathWorks or from your institution. For MATLAB install instructions, refer to https://github.com/ska-sa/skarab_docs (master branch)
+
+**Xilinx ISE/Vivado**
+For _Vivado-based_ flows, you need to install Xilinx Vivado. Currently we support version 2016.4. These are available from <xilinx.com> and will require a license. If you are part of an academic institution, you may be eligible for free licenses via the [Xilinx University Program](https://www.xilinx.com/support/university.html). More detailed instructions are available at https://github.com/ska-sa/skarab_docs (master branch)
+
+For _ISE-based_ flows, you need to install Xilinx ISE 14.7. Again, this is available from <xilinx.com>, and academic institutions may be eligible for free licenses via the [Xilinx University Program](https://www.xilinx.com/support/university.html).
 
 5) If you haven’t installed Python, then open a terminal <ctrl +alt + T>. In terminal type:
 “sudo apt-get install python”. 
