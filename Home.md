@@ -9,7 +9,7 @@ The tools create an ISE/Vivado project which is compiled using a generated TCL s
 
 ## JASPER MLIB_DEVEL DIRECTORY STRUCTURE
 
--**jasper_library/hdl_sources**: HDL source files for all user IP
+-**jasper_library/hdl_sources**: HDL source files for all user IP (Ethernet cores, ADC interfaces, etc.)
 
 -**jasper_library/yellow_blocks**: python classes for each yellow block in the simulink xps blockset. These classes contain the python code which tells the tool flow how each yellow block should modify the project's top-level HDL source file and vivado project.
 
