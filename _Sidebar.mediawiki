@@ -6,9 +6,9 @@
 
 *[https://github.com/casper-astro/mlib_devel/wiki/What-software-do-I-need Software Requirements]
 
-*[https://github.com/casper-astro/mlib_devel/wiki/How-to-install-Matlab Matlab Install]
+*[https://github.com/casper-astro/mlib_devel/wiki/How-to-install-Matlab Installing Matlab]
 
-*[https://github.com/casper-astro/mlib_devel/wiki/How-to-install-Xilinx-Vivado Xilinx Vivado Install]
+*[https://github.com/casper-astro/mlib_devel/wiki/How-to-install-Xilinx-Vivado Installing Xilinx Vivado]
 
-*[https://github.com/casper-astro/mlib_devel/wiki/How-to-install-Xilinx-ISE Xilinx ISE Install]
+*[https://github.com/casper-astro/mlib_devel/wiki/How-to-install-Xilinx-ISE Installing Xilinx ISE]
 
