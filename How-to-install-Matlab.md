@@ -14,22 +14,23 @@ The file should now be backed up.
 6) Terminal: Type “sudo ln -s libstdc++.so.6.0.13 libstdc++.so.6” and
 press enter. The file should now be linked.
 7) Terminal: set the matlab environment variable to call java 7. Type
-“​ export MATLAB_JAVA=”/usr/lib/jvm/java-7-openjdk-amd64/jre” and
+“​export MATLAB_JAVA=”/usr/lib/jvm/java-7-openjdk-amd64/jre” and
 press enter. Type “​echo $MATLAB_JAVA” to make sure the new path
 is set.
 8) Terminal: Make sure the java is executable. Type “​cd
 ~/Installs/Matlab2012b” and press enter. Type “​chmod +x
 sys/java/jre/glnxa64/jre/bin/java” and press enter.
-9) Terminal: You will now need to invoke the installer. Type “​ sudo
-./install -javadir /usr/lib/jvm/java-7-openjdk-amd64/jre ” ​ at the prompt
+9) Terminal: You will now need to invoke the installer. Type “​sudo
+./install -javadir /usr/lib/jvm/java-7-openjdk-amd64/jre” ​ at the prompt
 and press enter.
 10) The MathWorks Installer GUI should pop up. Select “Install without
 using the Internet” and select “Next”.
 11) You will be requested to sign the “License Agreement” page. Click
-“Yes” and then click “Next”.12) You will be requested to fill in the file installation key for your
-license. Wesley New (SKA-SA Matlab Administrator) should of
+“Yes” and then click “Next”.
+12) You will be requested to fill in the file installation key for your
+license. The Matlab Administrator should of
 provided a license and file installation key. If not, make sure you get
-one from him. Type in the file installation key and press “Next”. I
+one from him/her. Type in the file installation key and press “Next”. I
 choose to install my license file under “~/Matlab”.
 13) You will then be requested for the “Installation Type”. Click on the
 “Typical” radio button and press “Next”.
@@ -52,30 +53,32 @@ Then press “Next”. If all goes well then you will receive a message
 that says “Activation is complete.”. Click “Finish”.
 20) Open another terminal and navigate to the “opt” folder and
 remember to change user and group to your username with the
-following command: “​ sudo chown <username>:<username> Matlab
--R ​ ”
+following command: “​sudo chown <username>:<username> Matlab
+-R”
 21) Terminal: Navigate to the “home” folder and remember to change
-user and group to your username with the following command: “​ sudo
-chown <username>:<username> .matlab -R ​ ”
+user and group to your username with the following command: “​sudo
+chown <username>:<username> .matlab -R”
 22) It will be a good idea to create an Matlab R2012b startup script file
-on your Desktop with the following lines:1. #!/bin/bash
-2. cd /opt/Matlab/R2012b/bin/
-3. ./matlab
+on your Desktop with the following lines:
+   1. #!/bin/bash
+   2. cd /opt/Matlab/R2012b/bin/
+   3. ./matlab
 NB: Make sure the file is executable and that the nautilius documentation
 navigator is set to run the script.
 23) Run the script and the Matlab IDE will launch. You can now select
 the required Matlab m files (*.m) and continue.
 24) In order to run Matlab with the Casper tools please look at the
 CASPER wiki page:
-https://casper.berkeley.edu/wiki/MSSGE_Setup_with_Xilinx_14.x_an
-d_Matlab_2012b
-Install R2015b
+https://casper.berkeley.edu/wiki/MSSGE_Setup_with_Xilinx_14.x_and_Matlab_2012b
+
+**How To Install R2015b**
+
 1) OS Required/suggested: Ubuntu 14.04 LTS.
 2) Ubuntu 14.04. Using Nautilius, click on “R2015b_glnxa64.iso” and
 extract to “Installs/Matlab2015b”.
 3) If steps 4) - 10) have been implemented previously then just open a
-terminal <ctrl + alt + T> and type “​ cd ~/Installs/Matlab2015 ​ ” and
-enter. Then type “​ sudo ./install ​ ” and enter. Go to step 11). If steps
+terminal <ctrl + alt + T> and type “​ cd ~/Installs/Matlab2015” and
+enter. Then type “​sudo ./install” and enter. Go to step 11). If steps
 4)-10) have not been implemented then I suggest you try to execute
 this step first and if errors proceed with step 4)-10).
 4) Ubuntu 14.04. Open a terminal < ctrl + alt + T>. You will need to
