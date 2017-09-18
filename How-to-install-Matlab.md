@@ -66,6 +66,7 @@ on your Desktop with the following lines:
 
 NB: Make sure the file is executable and that the nautilius documentation
 navigator is set to run the script.
+
 23) Run the script and the Matlab IDE will launch. You can now select
 the required Matlab m files (*.m) and continue.
 24) In order to run Matlab with the Casper tools please look at the
@@ -146,6 +147,7 @@ on your Desktop with the following lines:
 
 NB: Make sure the file is executable and that the nautilius documentation
 navigator is set to run the script.
+
 25) Run the script and the Matlab IDE will launch. You can now select
 the required Matlab m files (*.m) and continue.
 26) In order to run Matlab with the Casper tools please look at the
@@ -209,6 +211,7 @@ on your Desktop with the following lines:
 
 NB: Make sure the file is executable and that the nautilius documentation
 navigator is set to run the script.
+
 20) Run the script and the Matlab IDE will launch. You can now select
 the required Matlab m files (*.m) and continue.
 21) In order to run Matlab with the Casper tools please look at the
