@@ -62,9 +62,9 @@ user and group to your username with the following command: “​sudo
 chown <username>:<username> .matlab -R”
 22) It will be a good idea to create an Matlab R2012b startup script file
 on your Desktop with the following lines:
-   1. #!/bin/bash
-   2. cd /opt/Matlab/R2012b/bin/
-   3. ./matlab
+* #!/bin/bash
+* cd /opt/Matlab/R2012b/bin/
+* ./matlab
 
 NB: Make sure the file is executable and that the nautilius documentation
 navigator is set to run the script.
@@ -144,9 +144,9 @@ user and group to your username with the following command: “​sudo
 chown <username>:<username> .matlab -R”
 24) It will be a good idea to create an Matlab R2015b startup script file
 on your Desktop with the following lines:
-   1. #!/bin/bash
-   2. cd /opt/Matlab/R2015b/bin/
-   3. ./matlab
+* #!/bin/bash
+* cd /opt/Matlab/R2015b/bin/
+* ./matlab
 
 NB: Make sure the file is executable and that the nautilius documentation
 navigator is set to run the script.
@@ -208,9 +208,9 @@ user and group to your username with the following command: “​sudo
 chown <username>:<username> .matlab -R”
 19) It will be a good idea to create an Matlab R2016b startup script file
 on your Desktop with the following lines:
-   1. #!/bin/bash
-   2. cd /opt/Matlab/R2016b/bin/
-   3. ./matlab
+* #!/bin/bash
+* cd /opt/Matlab/R2016b/bin/
+* ./matlab
 
 NB: Make sure the file is executable and that the nautilius documentation
 navigator is set to run the script.
