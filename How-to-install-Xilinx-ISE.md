@@ -48,9 +48,9 @@ chown <username>:<username> .Xilinx -R”. NB: This step may not
 be necessary, but it will not cause an issue if you execute anyway.
 15) It will be a good idea to create an ISE 14.7 startup script file on
 your Desktop with the following lines:
-1. #!/bin/bash
-2. ./opt/Xilinx/14.7/ISE_DS/settings64.sh
-3. ise
+* #!/bin/bash
+* ./opt/Xilinx/14.7/ISE_DS/settings64.sh
+* ise
 
 NB: Make sure the file is executable and that the nautilius documentation
 navigator is set to run the script.
