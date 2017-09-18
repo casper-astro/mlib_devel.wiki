@@ -87,9 +87,9 @@ install the JRE (Java Runtime Environment) if you don’t have it. Type
 5) Terminal: You will now need to backup file “libstdc++.so.6” and link to
 file “libstdc++.so.6.0.17”. Type in “cd
 ~/Installs/Matlab2015b/bin/glnxa64” and press enter.
-6) Terminal: Type “​ sudo mv libstdc++.so.6 libstdc++.so.6_bu ​ ” and enter.
+6) Terminal: Type “​sudo mv libstdc++.so.6 libstdc++.so.6_bu” and enter.
 The file should now be backed up.
-7) Terminal: Type “​ sudo ln -s libstdc++.so.6.0.17 libstdc++.so.6 ​ ” and
+7) Terminal: Type “​sudo ln -s libstdc++.so.6.0.17 libstdc++.so.6” and
 press enter. The file should now be linked.8) Terminal: set the matlab environment variable to call java 7. Type
 “​ export MATLAB_JAVA=/usr/lib/jvm/java-7-openjdk-amd64/jre ​ ” and
 press enter. Type “​ echo $MATLAB_JAVA ​ ” to make sure the new path
