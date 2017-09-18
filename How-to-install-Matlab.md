@@ -1,24 +1,25 @@
-Install R2012b
+**How to Install R2012b**
+
 1) OS Required/suggested: Ubuntu 14.04 LTS.
 2) Ubuntu 14.04. Using Nautilius, click on R2012b_UNIX.iso and extract
 to “Installs/Matlab2012b”.
 3) Ubuntu 14.04. Open a terminal < ctrl + alt + T>. You will need to
 install the JRE (Java Runtime Environment) if you don’t have it. Type
-“​ sudo apt-get install openjdk-7-jre ​ ” at the prompt and press enter.
+“​sudo apt-get install openjdk-7-jre” at the prompt and press enter.
 4) Terminal: You will now need to backup file “libstdc++.so.6” and link to
-file “libstdc++.so.6.0.13”. Type in “​ cd
-~/Installs/Matlab2012b/bin/glnxa64 ​ ” and press enter.
+file “libstdc++.so.6.0.13”. Type in “​cd
+~/Installs/Matlab2012b/bin/glnxa64” and press enter.
 5) Terminal: Type “sudo mv libstdc++.so.6 libstdc++.so.6_bu” and enter.
 The file should now be backed up.
 6) Terminal: Type “sudo ln -s libstdc++.so.6.0.13 libstdc++.so.6” and
 press enter. The file should now be linked.
 7) Terminal: set the matlab environment variable to call java 7. Type
-“​ export MATLAB_JAVA=”/usr/lib/jvm/java-7-openjdk-amd64/jre ​ ” and
-press enter. Type “​ echo $MATLAB_JAVA ​ ” to make sure the new path
+“​ export MATLAB_JAVA=”/usr/lib/jvm/java-7-openjdk-amd64/jre” and
+press enter. Type “​echo $MATLAB_JAVA” to make sure the new path
 is set.
-8) Terminal: Make sure the java is executable. Type “​ cd
-~/Installs/Matlab2012b ​ ” and press enter. Type “​ chmod +x
-sys/java/jre/glnxa64/jre/bin/java ​ ” and press enter.
+8) Terminal: Make sure the java is executable. Type “​cd
+~/Installs/Matlab2012b” and press enter. Type “​chmod +x
+sys/java/jre/glnxa64/jre/bin/java” and press enter.
 9) Terminal: You will now need to invoke the installer. Type “​ sudo
 ./install -javadir /usr/lib/jvm/java-7-openjdk-amd64/jre ” ​ at the prompt
 and press enter.
