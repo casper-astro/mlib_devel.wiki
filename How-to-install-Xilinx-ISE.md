@@ -1,6 +1,6 @@
 This section explains how to install Xilinx ISE 14.7.
 
-**How to install Xilinx ISE 14.7**
+## How to install Xilinx ISE 14.7
 
 1) OS Required/suggested: Ubuntu 14.04 LTS. Xilinx now supports
 Ubuntu 14.04 LTS.
