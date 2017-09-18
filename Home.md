@@ -1,12 +1,13 @@
-**Introduction**
+# What is mlib_devel?
 
-Mlib_devel is a set of libraries and tools that allow you to design for supported Xilinx FPGA hardware platforms. It uses Matlab Simulink, ISE/Vivado and Xilinx System Generator as a frontend to aid in design of particularly DSP systems.
+`mlib_devel` is a set of DSP libraries and tools maintained by the [Collaboration for Astronomical Signal Processing and Electronics Research (CASPER)](https://casper.berkeley.edu). Within the collaboration, it is affectionately referred to as _The Toolflow._
+
+`mlib_devel` allows you to generate firmware designs which can run on supported Xilinx FPGA hardware platforms. It uses Xilinx ISE/Vivado to perform compiles of designs into FPGA bitcode, and MATLAB Simulink and Xilinx System Generator as a frontend to provide a graphical interface which makes it easy to design DSP pipelines. `mlib_devel` contains a suite of libraries providing common functionality needed by DSP systems used in radio astronomy -- for example: flexible FFTs, FIR filters, correlator modules, etc. Crucially, it also contains blocks providing high-level interfaces to board-level resources, such as memories, high-speed (Ethernet) IO, Analog-to-digital Converters (ADCs), and Digital-to-Analog Converters (DACs). `mlib_devel` is designed to be used with [casperfpga](https://github.com/casper-astro/casperfpga), a software suite which makes it easy to interact with firmware while it is running on an FPGA.
+
 
 The tools create an ISE/Vivado project which is compiled using a generated TCL script. The output bitstream contains more than just the bitstream and includes major design configuration and a memory map of the devices in the design accessible from software. 
 
-The software to program and manage the hardware is available and called [CasperFGPA](https://github.com/casper-astro/casperfpga)
-
-**JASPER MLIB_DEVEL DIRECTORY STRUCTURE** 
+## JASPER MLIB_DEVEL DIRECTORY STRUCTURE
 
 -**jasper_library/hdl_sources**: HDL source files for all user IP
 
@@ -21,4 +22,3 @@ Then there's the entire **mlib_devel/casper_library**, which is all the matlab/s
 Everything in **mlib_devel/xps_base** is obsolete. It contains the pcores, which the old casper tool set utilises. Jasper does not make use of this though.
 
 Then there is the entire **mlib_devel/xps_library**, which contains all the matlab/simulink yellow block files for the casper XPS (Xilinx Platform Studio) libraries.
-
