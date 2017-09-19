@@ -19,27 +19,29 @@ For _Vivado-based_ flows, you need to install Xilinx Vivado. Currently we suppor
 
 For _ISE-based_ flows, you need to install Xilinx ISE 14.7. Again, this is available from <xilinx.com>, and academic institutions may be eligible for free licenses via the [Xilinx University Program](https://www.xilinx.com/support/university.html).
 
-5) If you haven’t installed Python, then open a terminal <ctrl +alt + T>. In terminal type:
-“sudo apt-get install python”. 
-This will install the python package. 
+**Python**
+The toolflow requires Python 2.7. If you don't have it already you can install it in Ubuntu envoronments by opening a terminal <ctrl +alt + T> and running the command `sudo apt-get install python`.
 
-6) If you haven’t installed Python pip, then in the terminal type:
-“sudo apt-get install python-pip”. This will install the python pip package (package manager to install/manage python software packages). 
+You'll also need the (https://pypi.python.org/pypi/PyYAML)[PyYAML] package. You can download this and install this directly from source, or use a Python package manager, for example, (https://pypi.python.org/pypi/pip)[pip]. To install pip, from a terminal, run `sudo apt-get install python-pip`.
 
-7) If you haven’t installed Python yaml, then in the terminal type:
-“sudo pip install pyyaml”. This will install the yaml python module.
+Once you have pip installed, you can install pyyaml by running the command `sudo pip install pyyaml` in a terminal.
 
-8) Using the terminal, type the following:
-“git clone https://github.com/casper-astro/mlib_devel.git (master branch)”. 
-This will clone the mlib_devel repository onto your local machine.
+## Obtaining the Toolflow
 
-9) Using the terminal, type the following:
+The CASPER toolflow resides in this repository. You can download a copy of it to your local machine with the command `git clone https://github.com/casper-astro/mlib_devel.git`. This will leave you on the master branch. If you wish to select another branch (for example, the `roach2` branch) you can do this by first going in to the newly-cloned repository (`cd mlib_devel`) and then switching branches with `git checkout -b roach2 origin/roach2`. You can always see what remote branches are available (i.e., which branches are in the casper-astro github repository) by running `git branch -r` in your local `mlib_devel` folder.
+
+Using the terminal, type the following:
 “git status” in the “mlib_devel” folder. 
 This should indicate that the master branch has been selected.
 
-10) There are two ways of working with Jasper. You can do this initially with the matlab GUI to compile the front end and then handle the middleware and backend generation using Python or you can run everything in Python. The former stage is more for design and debugging (steps 12-21) and the later stage (steps 22-25) is for the final tested and working design. This How To will cover both methods.
+## Configuring the Toolflow
 
-11) It is now time to setup the Xilinx, Matlab and work paths to suit your directory setup. If you don’t do this then the below steps will never work. Using the terminal, go to the “mlib_devel” directory and read the “README.startsg” file, which will explain what “startsg” and “startsg.local” does and how to set it up. Now copy “startsg.local.example” to “startsg.local” and add the correct path to the following parameters in “startsg.local”: “XILINX_PATH” (path to your Xilinx script), “MATLAB_PATH” (path to your Matlab script), “PLATFORM” (this is set to “lin64” for a 64 bit Linux system) and “JASPER_BACKEND” (this is set to “vivado” by default, but can also be “ise”). Remember to save the file. NB: Please do not commit or push these file changes to the git repo, as this file will constantly change from one user to the next.  
+It is now time to setup the Xilinx, Matlab and work paths to suit your directory setup. This tells the toolflow where you have installed MATLAB and Xilinx tools, so that it can find and run them. The configuration will depend on the options you selected when you installed these tools.
+Using the terminal, go to the “mlib_devel” directory and read the `README.startsg` file, which will explain what `startsg` and `startsg.local` does and how to set it up. Now copy `startsg.local.example` to `startsg.local` and add the correct path to the following parameters in `startsg.local`: `XILINX_PATH` (path to your Xilinx script), `MATLAB_PATH` (path to your Matlab script), `PLATFORM` (this is set to `lin64` for a 64 bit Linux system) and `JASPER_BACKEND` (this is set to `vivado` by default, but can also be `ise`). Remember to save the file. NB: Please do not commit or push these file changes to the git repo, as this file will constantly change from one user to the next. In fact, the repository has been explicitly configured to ignore changes to the `startsg.local` file -- you shouldn't change this behaviour!
+
+## Running the Toolflow
+
+11) There are two ways of working with the [new, Vivado-based] CASPER toolflow. You can do this initially with the MATLAB GUI to compile the front end and then handle the middleware and backend generation using Python or you can run everything in Python. The former stage is more for design and debugging (steps 12-21) and the later stage (steps 22-25) is for the final tested and working design. This How To will cover both methods.
 
 12) **Matlab/Python method:** Using the terminal, type the following under “mlib_devel”:
 “./startsg” 
