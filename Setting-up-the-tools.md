@@ -22,7 +22,7 @@ For _ISE-based_ flows, you need to install Xilinx ISE 14.7. Again, this is avail
 **Python**
 The toolflow requires Python 2.7. If you don't have it already you can install it in Ubuntu envoronments by opening a terminal <ctrl +alt + T> and running the command `sudo apt-get install python`.
 
-You'll also need the (https://pypi.python.org/pypi/PyYAML)[PyYAML] package. You can download this and install this directly from source, or use a Python package manager, for example, (https://pypi.python.org/pypi/pip)[pip]. To install pip, from a terminal, run `sudo apt-get install python-pip`.
+You'll also need the [PyYAML](https://pypi.python.org/pypi/PyYAML) package. You can download this and install this directly from source, or use a Python package manager, for example, [pip](https://pypi.python.org/pypi/pip). To install pip, from a terminal, run `sudo apt-get install python-pip`.
 
 Once you have pip installed, you can install pyyaml by running the command `sudo pip install pyyaml` in a terminal.
 
