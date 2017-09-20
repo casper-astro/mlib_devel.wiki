@@ -12,3 +12,7 @@
 
 *[https://github.com/casper-astro/mlib_devel/wiki/How-to-install-Xilinx-ISE Installing Xilinx ISE]
 
+# Documentation
+
+*[https://github.com/casper-astro/mlib_devel/wiki/Block Documentation]
+
