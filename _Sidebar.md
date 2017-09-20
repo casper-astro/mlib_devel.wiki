@@ -1,18 +1,18 @@
-[https://github.com/casper-astro/mlib_devel/wiki/home Home]
+[Home](https://github.com/casper-astro/mlib_devel/wiki/home)
 
 # Getting Started
 
-*(https://github.com/casper-astro/mlib_devel/wiki/Setting-up-the-tools Setup]
+*[Setup](https://github.com/casper-astro/mlib_devel/wiki/Setting-up-the-tools)
 
-*(https://github.com/casper-astro/mlib_devel/wiki/What-software-do-I-need Software Requirements]
+*[Software Requirements](https://github.com/casper-astro/mlib_devel/wiki/What-software-do-I-need)
 
-*(https://github.com/casper-astro/mlib_devel/wiki/How-to-install-Matlab Installing Matlab]
+*[Installing MATLAB](https://github.com/casper-astro/mlib_devel/wiki/How-to-install-Matlab)
 
-*(https://github.com/casper-astro/mlib_devel/wiki/How-to-install-Xilinx-Vivado Installing Xilinx Vivado]
+*[Installing Xilinx Vivado](https://github.com/casper-astro/mlib_devel/wiki/How-to-install-Xilinx-Vivado)
 
-*(https://github.com/casper-astro/mlib_devel/wiki/How-to-install-Xilinx-ISE Installing Xilinx ISE]
+*[Installing Xilinx ISE](https://github.com/casper-astro/mlib_devel/wiki/How-to-install-Xilinx-ISE)
 
 # Documentation
 
-*(https://github.com/casper-astro/mlib_devel/wiki/Block-Documentation)[Block Documentation]
+*[Block Documentation](https://github.com/casper-astro/mlib_devel/wiki/Block-Documentation)
 
