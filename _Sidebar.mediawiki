@@ -14,5 +14,5 @@
 
 # Documentation
 
-*[https://github.com/casper-astro/mlib_devel/wiki/Block-Documentation]
+*[https://github.com/casper-astro/mlib_devel/wiki/Block-Documentation Block Documentation]
 
