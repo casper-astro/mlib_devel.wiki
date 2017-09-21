@@ -1,5 +1,7 @@
 # How To Install Xilinx Vivado 
 
+This section explains how to install Xilinx Vivado.
+
 ## Install Vivado 2014.3.1
 
 1) OS Required/suggested: Ubuntu 14.04 LTS. Xilinx now supports
