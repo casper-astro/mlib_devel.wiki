@@ -6,6 +6,8 @@
 
 * [Software Requirements](https://github.com/casper-astro/mlib_devel/wiki/What-software-do-I-need)
 
+* [Installs](https://github.com/casper-astro/mlib_devel/wiki/How-to-install-Software)
+
 * [Installing MATLAB](https://github.com/casper-astro/mlib_devel/wiki/How-to-install-Matlab)
 
 * [Installing Xilinx Vivado](https://github.com/casper-astro/mlib_devel/wiki/How-to-install-Xilinx-Vivado)
