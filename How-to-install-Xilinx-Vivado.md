@@ -1,4 +1,4 @@
-This section explains how to install Xilinx Vivado.
+This section explains how to install Xilinx Vivado and setup JTAG drivers.
 
 ## Install Vivado 2014.3.1
 
