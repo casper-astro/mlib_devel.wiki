@@ -1,5 +1,3 @@
-# How To Install Xilinx Vivado 
-
 This section explains how to install Xilinx Vivado.
 
 ## Install Vivado 2014.3.1
