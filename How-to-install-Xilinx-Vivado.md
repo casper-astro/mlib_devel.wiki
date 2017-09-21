@@ -180,48 +180,6 @@ License Manager” by clicking on the red cross at the top left of the
 window. You will be prompted if you want to close the “Vivado
 License Manager”. Click “Yes”.
 
-### Optional: Install USB Drivers for JTAG
-
-NB: These steps may not be necessary, as the USB drivers may indeed be installed when
-Vivado is installed, but I don’t think so, because I was unable to detect the JTAG Xilinx USB
-programmer until I installed these drivers when I was using the ISE 14.7 IDE. Try to detect the
-JTAG without installing these drivers and if the JTAG hardware cannot be detected then follow
-these steps.
-1) To install the USB driver please open up a terminal <ctrl+alt+T> and
-follow the instructions below - NB: try the later part first i.e. running
-the dedicated “install_drivers” script. If it does not work then try the
-former part:sudo apt-get install gitk git libusb-dev build-essential libc6-dev fxload
-OR ​ ignore the above and just do the following (may only apply to Vivado
-2015.4):
-For Linux, because root or sudo access is required to install drivers, this
-option (the installing of cable drivers) has been removed from the Linux installer beginning in 
-Vivado 2015.4. The general Vivado installer can now
-be run on Linux without root or sudo privileges. To install cable drivers on
-Linux, there is now a script that must be run as root or sudo post
-installation.
-Script Location:
-<Vivado Install Dir>
-/data/xicom/cable_drivers/lin64/install_script/install_drivers/
-Script Name: install_drivers
-
-Update: 30 May 2016
-It was discovered that the running the install_drivers script as above does
-not work reliably. The most reliable way to install the JTAG cable drivers is
-to use the drivers provided with ISE.
-A folder containing all the files required has been uploaded in the same
-folder as this document: linux_jtag_cable_drivers.tar.gz. This also includes
-a useful installation script that prepares the files and places them in the
-correct directories.
-Instructions:
-1. Extract the contents of the file linux_jtag_cable_drivers.tar.gz
-2. Run: sudo ./install.sh (NB!: Must run as sudo)
-
-2) It may be a good idea to power your PC/lap top down and then up
-again as the USB drivers may not take affect until this happens. In my
-case, I plugged a stick drive into the USB and then ejected that and
-connected the Xilinx Platform Cable USB module. Once this wasdone then the status 
-LED illuminated and I was able to configure the FPGA via JTAG.
-
 ## Install Vivado 2016.2 (and 2016.4 (TBC))
 
 1) OS Required/suggested: Ubuntu 14.04 LTS, Ubuntu 16.04 LTS (with tweaks) and 
@@ -274,7 +232,7 @@ following command: “​sudo chown <username>:<username> Xilinx
 user and group to your username with the following command: “​sudo
 chown <username>:<username> .Xilinx -R”
 15) DocNav will not work unless you follow the steps highlighted in the
-text file: “set_up_vivado_2015.1_on_ubuntu_14.04” (Doc Nav section
+text file: “[set_up_vivado_2015.1_on_ubuntu_14.04](https://drive.google.com/file/d/0B2dCFqGD5y-8amdKbWZBM18yTEE/view?usp=sharing)” (Doc Nav section
 only). Install the i386 architecture and then install the missing
 libraries. All the commands are highlighted in the attached file.
 16) DocNav will now open, but you won’t be able to open the
@@ -309,24 +267,11 @@ License Manager” by clicking on the red cross at the top left of the
 window. You will be prompted if you want to close the “Vivado
 License Manager”. Click “Yes”.
 
-### Optional: Install USB Drivers for JTAG
+## Optional: Install USB Drivers for JTAG (Vivado 2014.3.1, 2015.4, 2016.2, 2016.4)
 
-NB: These steps may not be necessary, as the USB drivers may indeed be installed when
-Vivado is installed, but I don’t think so, because I was unable to detect the JTAG Xilinx USB
-programmer until I installed these drivers when I was using the ISE 14.7 IDE. Try to detect theJTAG without installing these drivers and if the JTAG hardware cannot be detected then follow
-these steps.
-1) To install the USB driver please open up a terminal <ctrl+alt+T> and
-follow the instructions below - NB: try the later part first i.e. running
-the dedicated “install_drivers” script. If it does not work then try the
-former part:sudo apt-get install gitk git libusb-dev build-essential libc6-dev fxload
-OR ​ ignore the above and just do the following (may only apply to Vivado
-2016.2):
-For Linux, because root or sudo access is required to install drivers, this
-option (the installing of cable drivers) has been removed from the Linux
-installer beginning in Vivado 2016.2. The general Vivado installer can now
-be run on Linux without root or sudo privileges. To install cable drivers on
-Linux, there is now a script that must be run as root or sudo post
-installation.
+To install cable drivers on Linux, there is now a script that must be run as 
+root or sudo post installation.
+
 Script Location:
 <Vivado Install Dir>
 /data/xicom/cable_drivers/lin64/install_script/install_drivers/
@@ -341,8 +286,9 @@ folder as this document: linux_jtag_cable_drivers.tar.gz. This also includes
 a useful installation script that prepares the files and places them in the
 correct directories.
 Instructions:
-1. Extract the contents of the file linux_jtag_cable_drivers.tar.gz2. 
-Run: sudo ./install.sh (NB!: Must run as sudo)
+* Extract the contents of the file linux_jtag_cable_drivers.tar.gz 
+* Run: sudo ./install.sh (NB!: Must run as sudo)
+
 2) It may be a good idea to power your PC/lap top down and then up
 again as the USB drivers may not take affect until this happens. In my
 case, I plugged a stick drive into the USB and then ejected that and
