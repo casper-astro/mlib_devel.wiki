@@ -51,7 +51,7 @@ following command: “sudo chown <username>:<username> Xilinx
 user and group to your username with the following command: “​sudo
 chown <username>:<username> .Xilinx -R”
 15) DocNav will not work unless you follow the steps highlighted in the
-text file: “set_up_vivado_2015.1_on_ubuntu_14.04” (Doc Nav section
+text file: “[set_up_vivado_2015.1_on_ubuntu_14.04](https://drive.google.com/file/d/0B2dCFqGD5y-8amdKbWZBM18yTEE/view?usp=sharing)” (Doc Nav section
 only). Install the i386 architecture and then install the missing
 libraries. All the commands are highlighted in the attached file.
 16) DocNav will now open, but you won’t be able to open the
@@ -141,7 +141,7 @@ following command: “​sudo chown <username>:<username> Xilinx
 user and group to your username with the following command: “​sudo
 chown <username>:<username> .Xilinx -R”
 15) DocNav will not work unless you follow the steps highlighted in the
-text file: “set_up_vivado_2015.1_on_ubuntu_14.04” (Doc Nav section
+text file: “[set_up_vivado_2015.1_on_ubuntu_14.04](https://drive.google.com/file/d/0B2dCFqGD5y-8amdKbWZBM18yTEE/view?usp=sharing)”(Doc Nav section
 only). Install the i386 architecture and then install the missing
 libraries. All the commands are highlighted in the attached file.
 16) DocNav will now open, but you won’t be able to open the
@@ -282,14 +282,15 @@ It was discovered that the running the install_drivers script as above does
 not work reliably. The most reliable way to install the JTAG cable drivers is
 to use the drivers provided with ISE.
 A folder containing all the files required has been uploaded in the same
-folder as this document: linux_jtag_cable_drivers.tar.gz. This also includes
+folder as this document: [linux_jtag_cable_drivers.tar.gz](https://drive.google.com/file/d/0Byu0Sq2IEDuJdVFMMkNLN2pxYnc/view?usp=sharing). This also includes
 a useful installation script that prepares the files and places them in the
 correct directories.
+
 Instructions:
 * Extract the contents of the file linux_jtag_cable_drivers.tar.gz 
 * Run: sudo ./install.sh (NB!: Must run as sudo)
 
-2) It may be a good idea to power your PC/lap top down and then up
+It may be a good idea to power your PC/lap top down and then up
 again as the USB drivers may not take affect until this happens. In my
 case, I plugged a stick drive into the USB and then ejected that and
 connected the Xilinx Platform Cable USB module. Once this was
