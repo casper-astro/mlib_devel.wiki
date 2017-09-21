@@ -269,18 +269,9 @@ License Manager”. Click “Yes”.
 
 ## Optional: Install USB Drivers for JTAG (Vivado 2014.3.1, 2015.4, 2016.2, 2016.4)
 
-To install cable drivers on Linux, there is now a script that must be run as 
-root or sudo post installation.
-
-Script Location:
-<Vivado Install Dir>
-/data/xicom/cable_drivers/lin64/install_script/install_drivers/
-Script Name: install_drivers
-
-Update: 30 May 2016
-It was discovered that the running the install_drivers script as above does
-not work reliably. The most reliable way to install the JTAG cable drivers is
+The most reliable way to install the JTAG cable drivers is
 to use the drivers provided with ISE.
+
 A folder containing all the files required has been uploaded in the same
 folder as this document: [linux_jtag_cable_drivers.tar.gz](https://drive.google.com/file/d/0Byu0Sq2IEDuJdVFMMkNLN2pxYnc/view?usp=sharing). This also includes
 a useful installation script that prepares the files and places them in the
