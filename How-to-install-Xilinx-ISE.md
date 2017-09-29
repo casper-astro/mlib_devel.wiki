@@ -3,7 +3,7 @@ This section explains how to install Xilinx ISE 14.7.
 ## How to install Xilinx ISE 14.7
 
 1) OS Required/suggested: Ubuntu 14.04 LTS. Xilinx now supports
-Ubuntu 14.04 LTS.
+Ubuntu 14.04 LTS. Ubuntu 16.04 LTS can also be used (with tweaks)
 2) Click/double click on the “Xilinx_ISE_DS_Lin_14.7_1015_1.tar” file in
 the Ubuntu Nautilius document navigator and choose a folder to
 extract the files to. I use “home/Installs” in this document. If you use
@@ -96,3 +96,35 @@ case, I plugged a stick drive into the USB and then ejected that and
 connected the Xilinx Platform Cable USB module. Once this was
 done then the status LED illuminated and I was able to configure the
 FPGA via JTAG.
+
+### Tweaks for Ubuntu 16.04
+
+The tweaks required to get 14.7 working with Ubuntu 16.04 can vary based on specific
+versions of libraries that are installed. However, common requirements are:
+
+1) Edit the Xilinx .settings64 files, in the so that they point to the system libraries first, instead of the Xilinx ones. This will fix a conflict with 'awk'. 
+
+This requires moving the current LD_LIBRARY_PATH declaration from the end of the line to the start in:
+
+Xilinx/14.7/ISE_DS/common/.settings64.sh
+Xilinx/14.7/ISE_DS/EDK/.settings64.sh
+Xilinx/14.7/ISE_DS/ISE/.settings64.sh
+
+So
+
+if [ -n "$LD_LIBRARY_PATH" ]; then
+      LD_LIBRARY_PATH=${XILINX_EDK}/lib/lin64:${LD_LIBRARY_PATH};export
+LD_LIBRARY_PATH;
+
+becomes
+
+
+if [ -n "$LD_LIBRARY_PATH" ]; then
+      LD_LIBRARY_PATH=:${LD_LIBRARY_PATH}:${XILINX_EDK}/lib/lin64;export
+LD_LIBRARY_PATH;
+
+2) Once changing the settings files, a default LD_LIBRARY_PATH must be created if it does not already exist. A suggested path that allows 'awk' to be processed correctly is:
+
+LD_LIBRARY_PATH=/usr/lib/x86_64-linux-gnu/:/lib/x86_64-linux-gnu:/lib64/:/lib/
+
+(Some alternative methods for dealing with this can be found on the CASPER mailing list archive)
