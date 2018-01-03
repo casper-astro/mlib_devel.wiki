@@ -102,7 +102,14 @@ FPGA via JTAG.
 The tweaks required to get 14.7 working with Ubuntu 16.04 can vary based on specific
 versions of libraries that are installed. However, common requirements are:
 
-1) Edit the Xilinx .settings64 files, in the so that they point to the system libraries first, instead of the Xilinx ones. This will fix a conflict with 'awk'. 
+1) Change the default shell to bash: 
+
+Change the symbolic link sh -> dash to sh -> bash:
+cd /bin/
+sudo rm sh
+sudo ln -s bash sh
+
+2) Edit the Xilinx .settings64 files, in the so that they point to the system libraries first, instead of the Xilinx ones. This will fix a conflict with 'awk'. 
 
 This requires moving the current LD_LIBRARY_PATH declaration from the end of the line to the start in:
 
