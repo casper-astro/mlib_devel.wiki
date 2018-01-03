@@ -4,7 +4,7 @@ The recommended OS is Ubuntu as it is what the majority of the collaboration are
 
 | Platform  | OS | Matlab Version | Xilinx Tools | Latest supported mlib_devel |
 | --- | --- | --- | --- | --- |
-| ROACH1 or 2  | Ubuntu 12.04/14.04  | 2012b | ISE 14.7 | [ROACH HEAD](https://github.com/casper-astro/mlib_devel/tree/roach2) |
+| ROACH1 or 2  | Ubuntu 12.04/14.04  | 2013b | ISE 14.7 | [ROACH HEAD](https://github.com/casper-astro/mlib_devel/tree/roach2) |
 | SNAP  | Ubuntu 14.04/16.04 | 2016b | Vivado 2016.4 | [Master HEAD](https://github.com/casper-astro/mlib_devel) |
 | SKARAB  | Ubuntu 14.04/16.04  | 2016b | Vivado 2016.2 | [Master HEAD](https://github.com/casper-astro/mlib_devel) |
 
