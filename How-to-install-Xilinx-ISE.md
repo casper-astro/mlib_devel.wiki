@@ -130,7 +130,7 @@ if [ -n "$LD_LIBRARY_PATH" ]; then
       LD_LIBRARY_PATH=:${LD_LIBRARY_PATH}:${XILINX_EDK}/lib/lin64;export
 LD_LIBRARY_PATH;
 
-2) Once changing the settings files, a default LD_LIBRARY_PATH must be created if it does not already exist. A suggested path that allows 'awk' to be processed correctly is:
+3) Once changing the settings files, a default LD_LIBRARY_PATH must be created if it does not already exist. A suggested path that allows 'awk' to be processed correctly is:
 
 LD_LIBRARY_PATH=/usr/lib/x86_64-linux-gnu/:/lib/x86_64-linux-gnu:/lib64/:/lib/
 
