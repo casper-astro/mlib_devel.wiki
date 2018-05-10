@@ -180,11 +180,12 @@ License Manager” by clicking on the red cross at the top left of the
 window. You will be prompted if you want to close the “Vivado
 License Manager”. Click “Yes”.
 
-## Install Vivado 2016.2 (and 2016.4 (TBC))
+## Install Vivado 2016.2 (and 2016.4, 2018.1)
 
 1) OS Required/suggested: Ubuntu 14.04 LTS, Ubuntu 16.04 LTS (with tweaks) and 
 Red Hat 6.6 (Santiago). There was an issue using Ubuntu 12.04 LTS,
-which caused the DocNav utility to crash.
+which caused the DocNav utility to crash. 
+Note: 2018.1 works with Ubuntu 16.04.3 LTS
 2) Click/double click on the “Xilinx_Vivado_SDK_2016.2_0605_1.tar.gz”
 file in the Ubuntu Nautilius document navigator and choose a folder to
 extract the files to. I use “home/Installs” in this document. If you use
