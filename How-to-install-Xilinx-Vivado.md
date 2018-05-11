@@ -268,7 +268,7 @@ License Manager” by clicking on the red cross at the top left of the
 window. You will be prompted if you want to close the “Vivado
 License Manager”. Click “Yes”.
 
-## Optional: Install USB Drivers for JTAG (Vivado 2014.3.1, 2015.4, 2016.2, 2016.4)
+## Optional: Install USB Drivers for JTAG (Vivado 2014.3.1, 2015.4, 2016.2, 2016.4, 2018.1)
 
 The most reliable way to install the JTAG cable drivers is
 to use the drivers provided with ISE.
