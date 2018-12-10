@@ -9,13 +9,13 @@ For earlier platforms, which include ROACH1 and ROACH2, you should follow instru
 ## Required 3rd Party Tools
 
 **Operating System**
-We suggest Ubuntu 14.04 LTS, Ubuntu 16.04 LTS (with tweaks to the system) or Red Hat Enterprise 6.6 (Santiago). Other operating systems are viable, but proceed at your own risk!
+We suggest Ubuntu 16.04 LTS, (Ubunut 18.04 has been show not to work) or Red Hat Enterprise 6.7+ or 7.3+. Other operating systems are viable, but not recommended as there wont be many people running the same setup as you and support will be hard to come by! Please see the [Matlab System Requirements](https://www.mathworks.com/support/sysreq.html) and the [Vivado Design Suit User Guide pg 11](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2018_2/ug973-vivado-release-notes-install-license.pdf).
 
 **MATLAB**
-The tools currently support MATLAB 2016b, and the corresponding version of Simulink. You will need to obtain this software, and corresponding licenses either direct from MathWorks or from your institution. For MATLAB install instructions, refer to [Installs](https://github.com/casper-astro/mlib_devel/wiki/How-to-install-Software)
+The tools currently support MATLAB 2016b for the SNAP platform and MATLAB 2018a for the SKARAB platform, and the corresponding version of Simulink. You will need to obtain this software, and corresponding licenses either direct from MathWorks or from your institution. For MATLAB install instructions, refer to [Installs](https://github.com/casper-astro/mlib_devel/wiki/How-to-install-Software)
 
 **Xilinx ISE/Vivado**
-For _Vivado-based_ flows, you need to install Xilinx Vivado. Currently we support version 2016.4. These are available from <xilinx.com> and will require a license. If you are part of an academic institution, you may be eligible for free licenses via the [Xilinx University Program](https://www.xilinx.com/support/university.html). For Xilinx ISE/Vivado install instructions, refer to [Installs](https://github.com/casper-astro/mlib_devel/wiki/How-to-install-Software)
+For _Vivado-based_ flows, you need to install Xilinx Vivado. Currently we support version 2016.4 for the SNAP platform and 2018.2 for the SKARAB platform. These are available from <xilinx.com> and will require a license. If you are part of an academic institution, you may be eligible for free licenses via the [Xilinx University Program](https://www.xilinx.com/support/university.html). For Xilinx ISE/Vivado install instructions, refer to [Installs](https://github.com/casper-astro/mlib_devel/wiki/How-to-install-Software)
 
 For _ISE-based_ flows, you need to install Xilinx ISE 14.7. Again, this is available from <xilinx.com>, and academic institutions may be eligible for free licenses via the [Xilinx University Program](https://www.xilinx.com/support/university.html).
 
